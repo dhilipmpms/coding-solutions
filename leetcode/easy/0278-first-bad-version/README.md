@@ -44,13 +44,13 @@ Output: 1
 ## Solution
 
 **Language:** C  
-**Runtime:** 3 ms (beats 9.81%)  
-**Memory:** 8.4 MB (beats 8.99%)  
-**Submitted:** 2027-01-01T18:54:35.523Z  
+**Runtime:** 1 ms (beats 70.29%)  
+**Memory:** 8.3 MB (beats 77.76%)  
+**Submitted:** 2027-01-01T19:02:28.576Z  
 
 ```c
     {
-        int mid = l +(r-l) / 2;
+        int mid = l + (r-l) / 2; 
         if (isBadVersion(mid))
         {
             // firstBadVersion = mid;
