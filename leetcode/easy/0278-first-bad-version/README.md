@@ -44,9 +44,9 @@ Output: 1
 ## Solution
 
 **Language:** Python  
-**Runtime:** 49 ms  
-**Memory:** 19.3 MB  
-**Submitted:** 2027-01-01T17:32:19.057Z  
+**Runtime:** 46 ms (beats 54.81%)  
+**Memory:** 19.3 MB (beats 5.27%)  
+**Submitted:** 2027-01-01T18:28:38.123Z  
 
 ```py
 # The isBadVersion API is already defined for you.
@@ -54,9 +54,18 @@ Output: 1
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        for i in range(n+1):
-            if isBadVersion(i):
-                return i
+        firstBadVersion = -1
+        left = 1 
+        right = n+1
+        while left <= right:
+            mid = (left+ right) // 2 
+            if isBadVersion(mid):
+                firstBadVersion = mid
+                right = mid-1
+            else:
+                left = mid +1
+        return firstBadVersion
+
         
 ```
 
