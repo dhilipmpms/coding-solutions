@@ -13,7 +13,7 @@ You are given an API `bool isBadVersion(version)` which returns whether `version
  
 
 Original
-Java
+C
  **Example 1:** 
 
 ```
@@ -43,34 +43,32 @@ Output: 1
 
 ## Solution
 
-**Language:** Java  
-**Runtime:** 13 ms (beats 99.88%)  
-**Memory:** 42.1 MB (beats 6.78%)  
-**Submitted:** 2027-01-01T19:04:39.026Z  
+**Language:** C  
+**Runtime:** 4 ms (beats 2.69%)  
+**Memory:** 8.5 MB (beats 8.99%)  
+**Submitted:** 2027-01-01T18:54:44.693Z  
 
-```java
-/* The isBadVersion API is defined in the parent class VersionControl.
-      boolean isBadVersion(int version); */
+```c
+    {
+        int mid = l +(r-l) / 2;
+        if (isBadVersion(mid))
+        {
+            // firstBadVersion = mid;
+            r = mid-1;
+        }
+        else
+        {   
+            l = mid+1;
+    int r = n;
+    while (l<=r)
 
-public class Solution extends VersionControl {
-    public int firstBadVersion(int n) {
+    // int firstBadVersion = -1;
+    int l = 1;
 
-        int low =1;
-        int high = n;
-        int mid;
-        while (low<=high){
-            mid = low + (high-low) /2;
-            if(isBadVersion(mid)){
-                high = mid -1;
-            }
-            else{
-                low = mid+1;
-            }
-        }
-        return low;
-        
-    }
-}
+int firstBadVersion(int n) {
+// The API isBadVersion is defined for you.
+// bool isBadVersion(int version);
+
 ```
 
 ---
