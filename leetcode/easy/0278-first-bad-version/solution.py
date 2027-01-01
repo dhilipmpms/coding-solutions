@@ -1,0 +1,9 @@
+# The isBadVersion API is already defined for you.
+# def isBadVersion(version: int) -> bool:
+
+class Solution:
+    def firstBadVersion(self, n: int) -> int:
+        for i in range(n+1):
+            if isBadVersion(i):
+                return i
+        
