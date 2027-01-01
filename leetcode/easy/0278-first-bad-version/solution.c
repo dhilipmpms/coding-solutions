@@ -1,5 +1,5 @@
     {
-        int mid = l +(r-l) / 2;
+        int mid = l + (r-l) / 2; 
         if (isBadVersion(mid))
         {
             // firstBadVersion = mid;
