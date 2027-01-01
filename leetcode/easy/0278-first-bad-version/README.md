@@ -13,7 +13,7 @@ You are given an API `bool isBadVersion(version)` which returns whether `version
  
 
 Original
-Python3
+C
  **Example 1:** 
 
 ```
@@ -43,30 +43,24 @@ Output: 1
 
 ## Solution
 
-**Language:** Python  
-**Runtime:** 46 ms (beats 54.81%)  
-**Memory:** 19.3 MB (beats 5.27%)  
-**Submitted:** 2027-01-01T18:28:38.123Z  
+**Language:** C  
+**Runtime:** 2 ms (beats 33.10%)  
+**Memory:** 8.3 MB (beats 36.37%)  
+**Submitted:** 2027-01-01T18:50:33.406Z  
 
-```py
-# The isBadVersion API is already defined for you.
-# def isBadVersion(version: int) -> bool:
+```c
+            r = mid-1;
+            firstBadVersion = mid;
+        {
+        if (isBadVersion(mid))
+        long mid = l +(r-l) / 2;
+    {
+    while (l<=r)
+        }
+        else
+        {   
+            l = mid+1;
 
-class Solution:
-    def firstBadVersion(self, n: int) -> int:
-        firstBadVersion = -1
-        left = 1 
-        right = n+1
-        while left <= right:
-            mid = (left+ right) // 2 
-            if isBadVersion(mid):
-                firstBadVersion = mid
-                right = mid-1
-            else:
-                left = mid +1
-        return firstBadVersion
-
-        
 ```
 
 ---
