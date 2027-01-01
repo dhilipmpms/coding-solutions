@@ -44,15 +44,12 @@ Output: 1
 ## Solution
 
 **Language:** C  
-**Runtime:** 1 ms (beats 70.29%)  
+**Runtime:** 3 ms (beats 9.81%)  
 **Memory:** 8.4 MB (beats 8.99%)  
-**Submitted:** 2027-01-01T18:54:29.396Z  
+**Submitted:** 2027-01-01T18:54:35.523Z  
 
 ```c
     {
-    while (l<=r)
-    int l = 1;
-    int r = n;
         int mid = l +(r-l) / 2;
         if (isBadVersion(mid))
         {
@@ -65,7 +62,6 @@ Output: 1
         }
     }
     return l;
-    // int firstBadVersion = -1;
     
 }
 
