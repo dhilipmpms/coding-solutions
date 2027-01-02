@@ -8,12 +8,9 @@
         else
         {   
             l = mid+1;
-    int r = n;
+        }
+    }
+    return l;
+    
+}
     while (l<=r)
-
-    // int firstBadVersion = -1;
-    int l = 1;
-
-int firstBadVersion(int n) {
-// The API isBadVersion is defined for you.
-// bool isBadVersion(int version);
