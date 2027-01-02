@@ -1,0 +1,65 @@
+# Second Largest Digit in a String
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
+
+## Problem
+
+Given an alphanumeric string `s`, return *the **second largest** numerical digit that appears in* `s` *, or* `-1` *if it does not exist*.
+
+An **alphanumeric** string is a string consisting of lowercase English letters and digits.
+
+ 
+
+Original
+Python3
+ **Example 1:** 
+
+```
+Input: s = "dfa12321afd"
+Output: 2
+Explanation: The digits that appear in s are [1, 2, 3]. The second largest digit is 2.
+
+```
+
+ **Example 2:** 
+
+```
+Input: s = "abc1111"
+Output: -1
+Explanation: The digits that appear in s are [1]. There is no second largest digit. 
+
+```
+
+ 
+
+ **Constraints:** 
+
+- `1 <= s.length <= 500`
+- `s` consists of only lowercase English letters and digits.
+
+## Solution
+
+**Language:** Python  
+**Runtime:** 4 ms (beats 32.19%)  
+**Memory:** 19.2 MB (beats 75.25%)  
+**Submitted:** 2027-01-02T14:46:44.129Z  
+
+```py
+class Solution:
+    def secondHighest(self, s: str) -> int:
+        numeric = []
+        for i in range(len(s)):
+            if s[i].isnumeric():
+                if s[i] not in numeric:
+                    numeric.append(s[i])
+        
+        if len(numeric)<2:
+            return -1
+        
+        numeric.sort()
+        return int(numeric[-2])
+```
+
+---
+
+[View on LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/)
