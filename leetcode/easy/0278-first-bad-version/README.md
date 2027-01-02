@@ -44,9 +44,9 @@ Output: 1
 ## Solution
 
 **Language:** C  
-**Runtime:** 4 ms (beats 2.69%)  
-**Memory:** 8.5 MB (beats 8.99%)  
-**Submitted:** 2027-01-01T18:54:44.693Z  
+**Runtime:** 2 ms (beats 33.10%)  
+**Memory:** 8.4 MB (beats 36.37%)  
+**Submitted:** 2027-01-01T18:54:51.808Z  
 
 ```c
     {
@@ -59,15 +59,12 @@ Output: 1
         else
         {   
             l = mid+1;
-    int r = n;
+        }
+    }
+    return l;
+    
+}
     while (l<=r)
-
-    // int firstBadVersion = -1;
-    int l = 1;
-
-int firstBadVersion(int n) {
-// The API isBadVersion is defined for you.
-// bool isBadVersion(int version);
 
 ```
 
